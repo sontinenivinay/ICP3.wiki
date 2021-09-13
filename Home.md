@@ -12,5 +12,5 @@ This above mentioned code is used to link the bootstrap with the HTML.
 After that i have created the containers in that added rows and columns in that to achieve the required goals as per the ICP.
 
 Output:
-
+![](https://github.com/sontinenivinay/ICP3/blob/main/Web_Lesson3/InClassProgramming/screenshots/task2.PNG)
 
