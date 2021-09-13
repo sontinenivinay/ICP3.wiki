@@ -14,3 +14,16 @@ After that i have created the containers in that added rows and columns in that 
 Output:
 ![](https://github.com/sontinenivinay/ICP3/blob/main/Web_Lesson3/InClassProgramming/screenshots/task2.PNG)
 
+RWD Task:
+
+For this task i have created the one HTML, one CSS and one JS files
+attached the CSS and JS to the HTML page.
+
+In that user interface you can see the player score and computer score that indicates the number of games that player and the computer wins.
+
+after that added the three images with the button tags in that when we click on that automatically the random option will be selected for the computer. by using the if else conditions in the JavaScript winner will be getting in the interface.
+
+![](https://github.com/sontinenivinay/ICP3/blob/main/Web_Lesson3/InClassProgramming/screenshots/game.PNG)
+
+
+
